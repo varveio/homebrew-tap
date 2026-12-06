@@ -21,14 +21,16 @@ tap "varveio/tap"
 brew "varveio/tap/<formula>", trusted: true
 ```
 
-Both `varve` and `swath` install the signed and notarized release archives directly for macOS
-and Linux (x86-64 and ARM64), with no build toolchain required.
+Both `varve` and `swath` install the prebuilt release archives directly on macOS and Linux
+(x86-64 and ARM64) with no Go toolchain required; the macOS executables are signed and notarized.
 
 ## Maintaining
 
-- `tests.yml` runs tap syntax checks plus `brew install` and `brew test` across macOS (15 and 26)
-  and Linux (x86-64 and ARM64) on every pull request. Any source-built formula added later is
-  handled automatically by `brew test-bot` and `publish.yml`.
+- `tests.yml` runs tap syntax checks on every pull request, plus `brew install` and `brew test`
+  for changed prebuilt binary formulae across Apple silicon macOS (15 and 26) and Linux (x86-64
+  and ARM64). Any changed source-built formula runs `brew test-bot` and uploads bottles, which
+  are published by dispatching `publish.yml` (`brew pr-pull`) manually with the pull request
+  number and head SHA.
 - Version bumps are manual for now: update the formula's URLs and SHA-256 digests from the release's
   `SHA256SUMS` and open a pull request. `autobump.yml`, the scaffold's daily bump, is disabled: the
   organization does not let workflows open pull requests, and a pull request opened with a
