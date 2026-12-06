@@ -21,18 +21,15 @@ tap "varveio/tap"
 brew "varveio/tap/<formula>", trusted: true
 ```
 
-`varve` installs the signed and notarized release archive directly for macOS and Linux (x86-64
-and ARM64). `swath` builds from its release's source; bottles, built and tested by this tap's CI,
-install without a build toolchain on Apple silicon (macOS 15 and later) and on Linux (x86-64 and
-ARM64), while Intel macOS builds from source.
+Both `varve` and `swath` install the signed and notarized release archives directly for macOS
+and Linux (x86-64 and ARM64), with no build toolchain required.
 
 ## Maintaining
 
-- `tests.yml` runs `brew test-bot` on every pull request and uploads the bottles it builds.
-- `publish.yml` (`brew pr-pull`) is run by hand with a green pull request's number. It
-  uploads that PR's bottles to a GitHub release, adds the bottle block to the formula and
-  pushes to `main`.
-- Version bumps are manual for now: `brew bump-formula-pr --tap=varveio/tap <formula>`
-  opens the pull request. `autobump.yml`, the scaffold's daily bump, is disabled: the
+- `tests.yml` runs tap syntax checks plus `brew install` and `brew test` across macOS (15 and 26)
+  and Linux (x86-64 and ARM64) on every pull request. Any source-built formula added later is
+  handled automatically by `brew test-bot` and `publish.yml`.
+- Version bumps are manual for now: update the formula's URLs and SHA-256 digests from the release's
+  `SHA256SUMS` and open a pull request. `autobump.yml`, the scaffold's daily bump, is disabled: the
   organization does not let workflows open pull requests, and a pull request opened with a
   workflow's own token would not start `tests.yml`. A GitHub App token will enable it.
