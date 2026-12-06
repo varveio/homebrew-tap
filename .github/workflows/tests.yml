@@ -74,8 +74,8 @@ jobs:
               binary_formulae+=("$name")
             fi
           done < <(git -C "$tap_dir" diff --name-only "FETCH_HEAD...HEAD" -- 'Formula/*.rb')
-          printf 'source=%s\n' "${source_formulae[*]}" >> "$GITHUB_OUTPUT"
-          printf 'binary=%s\n' "${binary_formulae[*]}" >> "$GITHUB_OUTPUT"
+          printf 'source=%s\n' "${source_formulae[*]:-}" >> "$GITHUB_OUTPUT"
+          printf 'binary=%s\n' "${binary_formulae[*]:-}" >> "$GITHUB_OUTPUT"
 
       - name: Test source formulae
         if: github.event_name == 'pull_request' && steps.formulae.outputs.source != ''
