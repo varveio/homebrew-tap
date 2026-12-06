@@ -4,7 +4,8 @@ Homebrew formulae for Varve's open-source tools, on macOS and Linux.
 
 | Formula | What it is |
 |---|---|
-| [`swath`](Formula/swath.rb) | [swath](https://github.com/varveio/swath): parallel listing and inventory of object stores and filesystems |
+| [`varve`](Formula/varve.rb) | [Varve](https://github.com/varveio/varve): storage inventory and metadata record for S3, GCS, Azure, and filesystems |
+| [`swath`](Formula/swath.rb) | [Swath](https://github.com/varveio/swath): parallel listing and inventory of object stores and filesystems |
 
 ## Install
 
@@ -20,9 +21,10 @@ tap "varveio/tap"
 brew "varveio/tap/<formula>", trusted: true
 ```
 
-Formulae build from their release's source. Bottles, built and tested by this tap's CI, install
-without a build toolchain on Apple silicon (macOS 15 and later) and on Linux (x86-64 and ARM64);
-elsewhere, Intel macOS included, Homebrew builds from source.
+`varve` installs the signed and notarized release archive directly for macOS and Linux (x86-64
+and ARM64). `swath` builds from its release's source; bottles, built and tested by this tap's CI,
+install without a build toolchain on Apple silicon (macOS 15 and later) and on Linux (x86-64 and
+ARM64), while Intel macOS builds from source.
 
 ## Maintaining
 
