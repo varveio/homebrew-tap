@@ -4,7 +4,7 @@ class Varve < Formula
   license "Apache-2.0"
 
   livecheck do
-    url "https://github.com/varveio/varve"
+    url :stable
     strategy :github_latest
   end
 
