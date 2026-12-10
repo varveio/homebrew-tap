@@ -10,25 +10,25 @@ class Varve < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/varveio/varve/releases/download/v0.1.0/varve_darwin_arm64.tar.gz"
-      sha256 "13a0731cdffba88c8ac7211f3c6d2c9e54f3f770c63c6fca7345ea91f44e0f85"
+      url "https://github.com/varveio/varve/releases/download/v0.2.0/varve_darwin_arm64.tar.gz"
+      sha256 "82eb141b6f0054482edaed45624af2088016ef8206c6e8f99e90a07182240bcb"
     end
 
     on_intel do
-      url "https://github.com/varveio/varve/releases/download/v0.1.0/varve_darwin_amd64.tar.gz"
-      sha256 "8897d429f471a372fef003ed2ddfdf1ef7182544f335aa2c63a09d645f2ca7ad"
+      url "https://github.com/varveio/varve/releases/download/v0.2.0/varve_darwin_amd64.tar.gz"
+      sha256 "62a856ee9d90a9f85692f05e8abe6fe2a6c62df00cbd2e28f1f0119c0f3e7088"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/varveio/varve/releases/download/v0.1.0/varve_linux_arm64.tar.gz"
-      sha256 "141090b63ac7c390b5abd60229b46b62e766b703d82dc6acd486f1d162d93a08"
+      url "https://github.com/varveio/varve/releases/download/v0.2.0/varve_linux_arm64.tar.gz"
+      sha256 "22200c1fcdf8018c17e442ce8d7041dd8c27096d9f8a3df3a90cf8ab4639b94d"
     end
 
     on_intel do
-      url "https://github.com/varveio/varve/releases/download/v0.1.0/varve_linux_amd64.tar.gz"
-      sha256 "8c29d24801ca53d04b9409e735edb61609836e79648705fc7b46a7c948c387f7"
+      url "https://github.com/varveio/varve/releases/download/v0.2.0/varve_linux_amd64.tar.gz"
+      sha256 "1b3aa3960f1270d29c183b61f0bb6605cc17c89e3d234addeb4ffcf9384006ab"
     end
   end
 
