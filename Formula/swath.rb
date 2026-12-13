@@ -10,25 +10,25 @@ class Swath < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/varveio/swath/releases/download/v0.5.0/swath-0.5.0-darwin-arm64.tar.gz"
-      sha256 "34374e333812caf0083bec8566374e32309daf8b875545d35fbbf0e8d317bf55"
+      url "https://github.com/varveio/swath/releases/download/v0.6.0/swath_darwin_arm64.tar.gz"
+      sha256 "b1aeb0942384c28af4da51019fbfa893fb9bd7c95c79b27cef75bb5793a6615f"
     end
 
     on_intel do
-      url "https://github.com/varveio/swath/releases/download/v0.5.0/swath-0.5.0-darwin-amd64.tar.gz"
-      sha256 "6838c18f13ab89d87a4441ece5856d8a31d50a3c9fa08022bddb6b3fe72a8ae4"
+      url "https://github.com/varveio/swath/releases/download/v0.6.0/swath_darwin_amd64.tar.gz"
+      sha256 "5c4470f3c05c5a8a2df175e92394cdbfd80e9c3f4b948431c79ce7ba2dc5d767"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/varveio/swath/releases/download/v0.5.0/swath-0.5.0-linux-arm64.tar.gz"
-      sha256 "6ee2e60f7cb670160234d7b7910d75964cc545834ea86fde1ac03701c97fdcd2"
+      url "https://github.com/varveio/swath/releases/download/v0.6.0/swath_linux_arm64.tar.gz"
+      sha256 "63ecbd0d50cde4429a37d545a10dca5ee7fefec59338f128337aceef828cd5a1"
     end
 
     on_intel do
-      url "https://github.com/varveio/swath/releases/download/v0.5.0/swath-0.5.0-linux-amd64.tar.gz"
-      sha256 "d07eea0275ef9c68b0fc243b7ffa22b3bc2b416be500f8d8ce4226088111a835"
+      url "https://github.com/varveio/swath/releases/download/v0.6.0/swath_linux_amd64.tar.gz"
+      sha256 "6d824dc1a9d590191d50138a5f1b0accc90fca0311a70a4410dc3a68b30649f1"
     end
   end
 
