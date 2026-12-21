@@ -6,6 +6,7 @@ Homebrew formulae for Varve's open-source tools, on macOS and Linux.
 |---|---|
 | [`varve`](Formula/varve.rb) | [Varve](https://github.com/varveio/varve): storage inventory and metadata record for S3, GCS, Azure, and filesystems |
 | [`swath`](Formula/swath.rb) | [Swath](https://github.com/varveio/swath): parallel listing and inventory of object stores and filesystems |
+| [`pathshape`](Formula/pathshape.rb) | [pathshape](https://github.com/varveio/pathshape): summarize large path listings into a few layout patterns |
 
 ## Install
 
@@ -21,7 +22,7 @@ tap "varveio/tap"
 brew "varveio/tap/<formula>", trusted: true
 ```
 
-Both `varve` and `swath` install the prebuilt release archives directly on macOS and Linux
+`varve`, `swath` and `pathshape` install the prebuilt release archives directly on macOS and Linux
 (x86-64 and ARM64) with no Go toolchain required; the macOS executables are signed and notarized.
 
 ## Maintaining
