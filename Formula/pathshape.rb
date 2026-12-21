@@ -40,12 +40,12 @@ class Pathshape < Formula
   test do
     assert_match "pathshape v#{version}", shell_output("#{bin}/pathshape --version")
 
-    (testpath/"runs/part-0001.parquet").write "aaaa"
-    (testpath/"runs/part-0002.parquet").write "bbbb"
-    (testpath/"runs/part-0003.parquet").write "cccc"
-    (testpath/"runs/part-0004.parquet").write "dddd"
-    (testpath/"README.md").write "hi"
-    summary = JSON.parse(shell_output("#{bin}/pathshape --json #{testpath}"))
+    (testpath/"tree/runs/part-0001.parquet").write "aaaa"
+    (testpath/"tree/runs/part-0002.parquet").write "bbbb"
+    (testpath/"tree/runs/part-0003.parquet").write "cccc"
+    (testpath/"tree/runs/part-0004.parquet").write "dddd"
+    (testpath/"tree/README.md").write "hi"
+    summary = JSON.parse(shell_output("#{bin}/pathshape --json #{testpath}/tree"))
     assert_equal 5, summary.dig("descriptive_totals", "file_count")
     assert_equal 18, summary.dig("descriptive_totals", "size_bytes")
     assert_equal 1, summary.dig("outside", "measure", "file_count")
