@@ -10,25 +10,25 @@ class Pathshape < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/varveio/pathshape/releases/download/v0.2.0/pathshape_darwin_arm64.tar.gz"
-      sha256 "c362637aed07eb9dd1902fb4424d473672b9ef12fd28c79aae741412469bbec9"
+      url "https://github.com/varveio/pathshape/releases/download/v0.2.1/pathshape_darwin_arm64.tar.gz"
+      sha256 "e03dc403861b7bd5aaffb7397d382e0974692e8877451daf05fdd385bd21129c"
     end
 
     on_intel do
-      url "https://github.com/varveio/pathshape/releases/download/v0.2.0/pathshape_darwin_amd64.tar.gz"
-      sha256 "77c1afe5bbf3d013a8b18bc95ee9ee6e07798b38b87682c1c7ee7c67642dc9a8"
+      url "https://github.com/varveio/pathshape/releases/download/v0.2.1/pathshape_darwin_amd64.tar.gz"
+      sha256 "49912424437f5562576ac6e9e37388400e6b5877ffb95d6aaaedb6cbb96ae40d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/varveio/pathshape/releases/download/v0.2.0/pathshape_linux_arm64.tar.gz"
-      sha256 "a001a2045d494c406d152a3cd7353ae8e3366288fcb92f1f634618a0d868c095"
+      url "https://github.com/varveio/pathshape/releases/download/v0.2.1/pathshape_linux_arm64.tar.gz"
+      sha256 "607a99d26a014956e5b695d6be3cb27ad3d55435b46d1876fda256b2d2bc6a7a"
     end
 
     on_intel do
-      url "https://github.com/varveio/pathshape/releases/download/v0.2.0/pathshape_linux_amd64.tar.gz"
-      sha256 "f66f0290ba444e003f6ba84dc852272a4bb418610d5c7e72e64a6a5c0c539392"
+      url "https://github.com/varveio/pathshape/releases/download/v0.2.1/pathshape_linux_amd64.tar.gz"
+      sha256 "0eec81878ae14a2d70556808643803071360b1dbfad7b1a09504933147689e4a"
     end
   end
 
